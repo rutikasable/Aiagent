@@ -2,7 +2,7 @@ import "dotenv/config";
 import { createAgent, tool } from "langchain";
 import { z } from "zod";
 
-//tool
+
 const getWeather = tool(
   (input) => `It's always sunny in ${input.city}!`,
   {
